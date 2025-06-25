@@ -1,1 +1,1 @@
-Welcome to the avaliai-back wiki!
+Este repositório contém o back-end do sistema de geração de provas automatizadas utilizando Inteligência Artificial (IA). O objetivo do projeto é facilitar a criação dinâmica e personalizada de avaliações, proporcionando praticidade, agilidade e qualidade no processo de elaboração de provas.
